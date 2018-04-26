@@ -15,16 +15,11 @@
 - CentOS 7
 
 ## Model
-Latest_Price
+Price
 
 |Column|Type|Other|
 |----|----|----|
 |pair|string|notnull|
-|price|double||
+|latest_price|double||
+|yesterday_price|double||
 
-Yesterday_Price
-
-|Column|Type|Other|
-|----|----|----|
-|pair|string|notnull|
-|price|double||
