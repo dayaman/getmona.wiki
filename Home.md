@@ -11,6 +11,7 @@
 - Python3
 - Flask
 - DB
+  - sqlite3
   - SQLAlchemy
 - CentOS 7
 
